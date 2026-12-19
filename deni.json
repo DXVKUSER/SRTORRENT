@@ -13,14 +13,14 @@
       },
       {
         "nome": "[COLORpink]Servidor 2[/COLOR] [COLORlime]ON[/COLOR]",
-        "dns": "http://showmax.top",
+        "dns": "http://showmax.top:80",
         "username": "DeniseS9951",
         "password": "Cliente3054",
         "icon": "https://i.imgur.com/twyUxGe.jpeg"
       },
       {
         "nome": "[COLORwhite]Servidor 3[/COLOR] [COLORlime]ON[/COLOR]",
-        "dns": " http://on.xdps.space",
+        "dns": " http://on.xdps.space:80",
         "username": "17073308",
         "password": "82905346",
         "icon": "https://i.imgur.com/twyUxGe.jpeg"
@@ -34,14 +34,14 @@
       },
       {
         "nome": "[COLORpink]Servidor 5[/COLOR] [COLORlime]ON[/COLOR]",
-        "dns": " http://on.xdps.space",
+        "dns": " http://on.xdps.space:80",
         "username": "368493491",
         "password": "339242536",
         "icon": "https://i.imgur.com/twyUxGe.jpeg"
       },
       {
         "nome": "[COLORpink]Servidor 6[/COLOR] [COLORlime]ON[/COLOR]",
-        "dns": "http://lioncld.com",
+        "dns": "http://lioncld.com:80",
         "username": "Xv7P3D",
         "password": "YZsDQq",
         "icon": "https://i.imgur.com/twyUxGe.jpeg"
